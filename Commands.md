@@ -3,7 +3,10 @@
 <p align="center"><> = required</p>
 <p align="center">[] = optional</p><br />
 
-<b>`/core <admin/help/reload/update/info/ver> | ultracore.admin | Main command for majority of plugin features | /uc, /ucore, /ultracore`</b>
+<b>`/core <admin/help/reload/update/info/ver>`</b>  
+<b>`ultracore.admin`</b>  
+<b>`Main command for majority of plugin features`</b>   
+<b>`/uc, /ucore, /ultracore`</b>  
 
 <table style="width:100%">
   <tr>
