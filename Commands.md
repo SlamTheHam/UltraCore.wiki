@@ -1,4 +1,5 @@
-**COMMAND(S) | PERMISSION(S) | DESCRIPTION | ALIASES (<> = required [] = optional)**
+**COMMAND(S) | PERMISSION(S) | DESCRIPTION | ALIASES**  
+**(<> = required [] = optional)**  
 --------------------------------------------------------------------------------------------------------
 
 **Main Command(s)**
